@@ -4,33 +4,40 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <meta name="robots" content="noindex" />
-        <meta name="color-scheme" content="dark" />
-        <meta name="theme-color" content="#163a6b" />
-        <title>Sheet not found, Sarvesh Ganesan</title>
+        <meta name="color-scheme" content="light" />
+        <meta name="theme-color" content="#f7f8f7" />
+        <title>Page not found — Sarvesh Ganesan</title>
         <link rel="icon" href="/sarvesh-portfolio/favicon.svg" type="image/svg+xml" />
-        <link rel="stylesheet" href="/sarvesh-portfolio/style.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
             rel="stylesheet"
-            href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap"
+            href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
         />
+        <link rel="stylesheet" href="/sarvesh-portfolio/style.css" />
     </head>
     <body>
-        <main class="missing">
-            <section class="sheet" aria-labelledby="missing-title">
-                <div class="grid-ref" aria-hidden="true">
-                    <span>A</span><span>B</span><span>C</span><span>D</span><span>E</span
-                    ><span>F</span>
-                </div>
-                <div class="sheet-head">
-                    <h1 id="missing-title">This sheet isn’t in the set</h1>
-                    <p class="sheet-no">Sheet <b>404</b></p>
-                </div>
-                <p class="lede">
-                    The address may be mistyped, or the page moved. The full set of six sheets
-                    starts on the platform overview.
-                </p>
-                <a class="btn primary" href="/sarvesh-portfolio/">Open the drawing set</a>
-            </section>
+        <header class="site-header is-scrolled">
+            <div class="container header-inner">
+                <a class="brand" href="/sarvesh-portfolio/">
+                    <span class="brand-mark" aria-hidden="true">SG</span>
+                    <span class="brand-name">Sarvesh Ganesan</span>
+                </a>
+            </div>
+        </header>
+
+        <main class="missing-main">
+            <div class="container">
+                <section class="missing-card" aria-labelledby="missing-title">
+                    <p class="missing-code">Error 404</p>
+                    <h1 class="section-title" id="missing-title">Page not found</h1>
+                    <p class="section-desc">
+                        The address may be mistyped, or this page moved during a redesign. Head back
+                        to the portfolio overview to explore systems, projects, and writing.
+                    </p>
+                    <a class="btn btn-primary" href="/sarvesh-portfolio/">Return to portfolio</a>
+                </section>
+            </div>
         </main>
     </body>
 </html>
